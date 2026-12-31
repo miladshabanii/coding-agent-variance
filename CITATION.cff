@@ -11,6 +11,10 @@ license: MIT
 repository-code: "https://github.com/miladshabanii/coding-agent-variance"
 doi: 10.5281/zenodo.25291537
 date-released: 2026-12-16
+identifiers:
+  - type: other
+    value: "arXiv:2612.47484"
+    description: "arXiv preprint"
 preferred-citation:
   type: article
   title: "Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?"
@@ -20,7 +24,6 @@ preferred-citation:
       affiliation: Independent Researcher
       orcid: "https://orcid.org/0009-0002-0721-5103"
   year: 2026
-  publisher:
-    name: Zenodo
+  journal: "arXiv preprint arXiv:2612.47484"
   doi: 10.5281/zenodo.25291537
-  url: "https://doi.org/10.5281/zenodo.25291537"
+  url: "https://arxiv.org/abs/2612.47484"

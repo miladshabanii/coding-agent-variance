@@ -1,10 +1,11 @@
 # Same Agent, Same Task, Different Outcome
 
+[![arXiv](https://img.shields.io/badge/arXiv-2612.47484-b31b1b.svg)](https://arxiv.org/abs/2612.47484)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25291537.svg)](https://doi.org/10.5281/zenodo.25291537)
 
 **What can a harness recover from coding-agent run-to-run variance?**
 Milad Shabani ([ORCID 0009-0002-0721-5103](https://orcid.org/0009-0002-0721-5103)), Independent Researcher, 2026.
-Paper: [paper/main.pdf](paper/main.pdf) · Preprint on Zenodo: [doi:10.5281/zenodo.25291537](https://doi.org/10.5281/zenodo.25291537)
+Paper: [arXiv:2612.47484](https://arxiv.org/abs/2612.47484) · [paper/main.pdf](paper/main.pdf) · Archived on Zenodo: [doi:10.5281/zenodo.25291537](https://doi.org/10.5281/zenodo.25291537)
 
 When the same coding agent runs five times on the same task, it often succeeds in some runs and fails in others. This repository audits which simple harness policies recover that variance with the agent's model held fixed. The data are public leaderboard runs with five attempts per agent and task: two SWE-rebench sets (48 configurations, about 40 distinct scaffold-model setups) and the Terminal-Bench 2.0 leaderboard (67 configurations).
 
@@ -58,9 +59,10 @@ You need one row per run and five runs per (agent, task). The audit reports flak
   author    = {Shabani, Milad},
   title     = {Same Agent, Same Task, Different Outcome: What Can a Harness Recover from Coding-Agent Run-to-Run Variance?},
   year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.25291537},
-  url       = {https://doi.org/10.5281/zenodo.25291537},
-  note      = {Preprint. Code and data: https://github.com/miladshabanii/coding-agent-variance}
+  eprint    = {2612.47484},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SE},
+  url       = {https://arxiv.org/abs/2612.47484},
+  note      = {Archived at doi:10.5281/zenodo.25291537. Code and data: https://github.com/miladshabanii/coding-agent-variance}
 }
 ```

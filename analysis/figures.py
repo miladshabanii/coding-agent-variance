@@ -43,7 +43,7 @@ for ds in ("py", "ml", "tb"):
     a.annotate(f"+{J(ds, '06_core_stats.json')['C1']['gap_pp']:.1f}", (5, ys[-1]), xytext=(4, 0), textcoords="offset points", va="center",
                color=INK2, fontsize=7.5)
 a.set_xticks([1, 2, 3, 4, 5]); a.set_xlabel("runs of the same agent (k)"); a.set_ylabel("pass@k (%)")
-a.set_xlim(0.8, 5.7); style(a)
+a.set_xlim(0.8, 5.7); a.set_ylim(bottom=36); style(a)
 a.set_title("(a) Run-to-run variance leaves a gap", loc="left", fontsize=9, color=INK)
 a.legend([plt.Line2D([], [], color=C[d], marker=MK[d], lw=2, mec="white") for d in ("py", "ml", "tb")],
          ["Python", "Multilingual", "Terminal-Bench 2"], loc="lower right", fontsize=7.5)
@@ -81,12 +81,12 @@ for yi, (lab, v) in enumerate(rows):
 b.set_yticks(range(len(rows))); b.set_yticklabels([r[0] for r in rows], fontsize=8, color=INK)
 b.axvline(0, color=AXIS, lw=0.8); b.axvline(100, color=AXIS, lw=0.8, ls=":")
 b.text(99, len(rows) - 0.55, "oracle\n(hidden tests)", ha="right", va="top", fontsize=7, color=INK2)
-b.set_xlim(-10, 105); b.set_xlabel("share of the pass@1 to pass@5 gap recovered (%)")
+b.set_xlim(-10, 105); b.set_xlabel("share of the gap recovered (%)")
 b.grid(axis="x", color=GRID, lw=0.5); b.set_axisbelow(True)
 for s in ("top", "right", "left"):
     b.spines[s].set_visible(False)
 b.tick_params(axis="y", length=0)
-b.set_title("(b) What a harness recovers, agent model fixed", loc="left", fontsize=9, color=INK)
+b.set_title("(b) What a harness recovers", loc="left", fontsize=9, color=INK)
 b.legend([plt.Line2D([], [], color=C[d], marker=MK[d], ls="none", mec="white") for d in ("py", "ml")],
          ["Python", "Multilingual"], loc="lower right", fontsize=7.5)
 fig.tight_layout(); fig.savefig(os.path.join(OUT, "fig_overview.pdf")); plt.close(fig)
